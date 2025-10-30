@@ -1,0 +1,18 @@
+Button {
+                Background-color: green;
+                color: white;
+                padding: 10px;
+                border: radius 5px; ;
+              }
+              #btn2{
+                Background-color: red;
+                color: white;
+                padding: 10px;
+                border: radius 5px;
+              }
+              .generalstyle {
+                Background-color: Yellow;
+                color: black;
+                padding: 5px;
+                border: radius 5px;
+              }
